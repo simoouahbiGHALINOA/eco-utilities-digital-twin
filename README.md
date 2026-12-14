@@ -77,3 +77,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-utilities-digital-twin) | [README](https://github.com/simoouahbiGHALINOA/eco-utilities-digital-twin#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-utilities-digital-twin/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Utilities Digital Twin
+
+**About 🧭:** ECO-SYS Utilities project focused on digital twin 🪞 modeling, maintained in a dedicated repository.
+
+🧬 **Website:** [https://simoouahbighalinoa.github.io/eco-utilities-digital-twin/](https://simoouahbighalinoa.github.io/eco-utilities-digital-twin/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥑
+
+🐌 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
