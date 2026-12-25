@@ -1,5 +1,5 @@
 {
-  "name": "eco-utilities-digital-twin",
+  "name": "@eco/utilities-digital-twin",
   "version": "1.0.0",
   "private": true,
   "type": "module",
